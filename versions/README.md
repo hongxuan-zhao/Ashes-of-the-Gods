@@ -1,17 +1,17 @@
-# Windows 版本下载与回退
+# 诸神余烬 · Windows 离线版本库
 
-选择 [双界之誓 2.0](Ashes-v2.0.0.exe) 或 [初版 1.0](Ashes-v1.0.0.exe)，在文件页面点击 Download raw file。退出正在运行的游戏后，双击所选版本即可。切换程序不会把新版进度同步给旧版，换版前请参照[首页](../README.md)分别备份存档。
+当前推荐 [6.0 双界新生](Ashes-v6.0.0.exe)。登录 GitHub 后打开文件，点击 Download raw file。每个 EXE 都是完整游戏，不需要按顺序安装。回退前先关游戏，保留对应存档目录。新版本不会覆盖旧版的局内进度。
 
-| 版本 | 原始 EXE 的 SHA-256 |
-| --- | --- |
-| 2.0.0 | `550524DAC531258B995F8DB0BC57FF9A2C3FB83D9752935BCC60D193237670F9` |
-| 1.0.0 | `FB5C2883DCF32214D228DB728A19471C524C365C5AC8A75A7CF0841009D976F7` |
+[逐版内容与回退说明](../CHANGELOG.md) · [玩法和开发手记](../DEVLOG.md)
 
-## 恢复历史源码
-
-下载仓库根目录的 [Git 历史包](../Ashes-2026-12-15.bundle)，在文件所在目录运行以下命令。请使用新的目标目录，以免混入现有修改。
-
-    git clone Ashes-2026-12-15.bundle Ashes-restored
-    git -C Ashes-restored tag --list
-
-历史包内包含 v1.0.0、v2.0.0 标签、对应程序、源码、美术资源、编译脚本和首篇开发日志。该离线快照截至 2026-12-15，不会随仓库后续提交自动更新。
+| 独立程序 | 版本主题 | SHA-256 |
+|---|---|---|
+| [v6.0.0](Ashes-v6.0.0.exe) | 双界新生 | `54c26d14aef168311006812d1aa60889c2bed15b639ee88c0121a2eb30728e96` |
+| [v5.0.0](Ashes-v5.0.0.exe) | 诸神黄昏 | `0fd4ac9efe8bcf256b61bcb1e5ca3e40107ed23644766a4a24f96dc2f40cfb17` |
+| [v4.5.0](Ashes-v4.5.0.exe) | 万物有灵 | `8cb645c6e95659c52330ec8399de766093dff071ea06feb37d1f74546ba4e11a` |
+| [v4.0.0](Ashes-v4.0.0.exe) | 深渊探索 | `98d4c41a01060f7c4d14e6631f1d81be81cddc7935cc40838239c21c7e123e1d` |
+| [v3.5.0](Ashes-v3.5.0.exe) | 神器觉醒 | `84d12a7179ed844b7e915d5d088aba607646bcd9efc0193f22e68ea3fc8855ac` |
+| [v3.0.0](Ashes-v3.0.0.exe) | 众神赐福 | `2d3bbadc8119788fe3cada475b02fc63e42afde1cdff01deb7d8a665b1970078` |
+| [v2.5.0](Ashes-v2.5.0.exe) | 刹那回响 | `801e497806298d575fc72f31ceb02086a9e1d8626d5f35bd721e6e7389ade94d` |
+| [v2.0.0](Ashes-v2.0.0.exe) | 双界之誓 | `550524dac531258b995f8db0bc57ff9a2c3fb83d9752935bcc60d193237670f9` |
+| [v1.0.0](Ashes-v1.0.0.exe) | 初版 | `fb5c2883dcf32214d228db728a19471c524c365c5ac8a75a7cf0841009d976f7` |
