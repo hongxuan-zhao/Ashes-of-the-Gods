@@ -1,11 +1,12 @@
 # 诸神余烬 · Windows 离线版本库
 
-当前推荐 [6.0 双界新生](Ashes-v6.0.0.exe)。登录 GitHub 后打开文件，点击 Download raw file。每个 EXE 都是完整游戏，不需要按顺序安装。回退前先关游戏，保留对应存档目录。新版本不会覆盖旧版的局内进度。
+当前推荐 [7.0 神兵百相](Ashes-v7.0.0.exe)。登录 GitHub 后打开文件，点击 Download raw file。每个 EXE 都是完整游戏，不需要按顺序安装。回退前先关游戏，保留对应存档目录。新版本不会覆盖旧版的局内进度。
 
 [逐版内容与回退说明](../CHANGELOG.md) · [玩法和开发手记](../DEVLOG.md)
 
 | 独立程序 | 版本主题 | SHA-256 |
 |---|---|---|
+| [v7.0.0](Ashes-v7.0.0.exe) | 神兵百相 | `df47e9f76ef6dfef72103681e71841fb6ccf265824d54af7fa75dce042f8a4c3` |
 | [v6.0.0](Ashes-v6.0.0.exe) | 双界新生 | `54c26d14aef168311006812d1aa60889c2bed15b639ee88c0121a2eb30728e96` |
 | [v5.0.0](Ashes-v5.0.0.exe) | 诸神黄昏 | `0fd4ac9efe8bcf256b61bcb1e5ca3e40107ed23644766a4a24f96dc2f40cfb17` |
 | [v4.5.0](Ashes-v4.5.0.exe) | 万物有灵 | `8cb645c6e95659c52330ec8399de766093dff071ea06feb37d1f74546ba4e11a` |
