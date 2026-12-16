@@ -1,11 +1,16 @@
 # 诸神余烬 · Windows 离线版本库
 
-当前推荐 [11.0.0 万界机关](Ashes-v11.0.0.exe)。登录 GitHub 后打开文件，点击 Download raw file。每个 EXE 都是完整游戏，不需要按顺序安装。回退前先关游戏，保留对应存档目录。新版本不会覆盖旧版的局内进度。
+当前推荐 [14.0.0 六神终战](Ashes-v14.0.0.exe)。登录 GitHub 后打开文件，点击 Download raw file。每个 EXE 都是完整游戏，不需要按顺序安装。回退前先关游戏，保留对应存档目录。新版本不会覆盖旧版的局内进度。
 
 [逐版内容与回退说明](../CHANGELOG.md) · [玩法和开发手记](../DEVLOG.md)
 
 | 独立程序 | 版本主题 | SHA-256 |
 |---|---|---|
+| [v14.0.0](Ashes-v14.0.0.exe) | 六神终战 | `2d7aa73decbd9cc2e478af2ab7ddd441cff898fbf23c86b50fe83924d73be5ed` |
+| [v13.0.0](Ashes-v13.0.0.exe) | 灵宠协战 | `92592320ffe8395384cf6c7671a3d14038486498f0afe032bc112911e5bde04c` |
+| [v12.5.0](Ashes-v12.5.0.exe) | 命运回响 | `ba7da9bddce879b9ac67d26f6f335dd329a80851b1fa75a493a3b004173f162a` |
+| [v12.0.0](Ashes-v12.0.0.exe) | 神格觉醒 | `9f0afd164dccb725a2557fbf33ed9742cdedb3067303347dab5b7c5ce7ccdd2f` |
+| [v11.5.0](Ashes-v11.5.0.exe) | 围猎战局 | `bf80c47b166f51326c482d9e50af9433277f062f29d9b674e4fe2863b9c84f7d` |
 | [v11.0.0](Ashes-v11.0.0.exe) | 万界机关 | `816dfb11dfb853bfeb1018dd78128c205a511d1df069c15396ef39069f187459` |
 | [v10.5.0](Ashes-v10.5.0.exe) | 破阵断势 | `200d8dd3d8505821532046da1bd665b9f7079bd668abe07c4006970d5262d860` |
 | [v10.0.0](Ashes-v10.0.0.exe) | 神兵战势 | `10de3482f984548970cf642a0c3905f1bd877b28e5c910b1cb2dab50077e5991` |
