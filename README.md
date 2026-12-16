@@ -1,4 +1,20 @@
-# 诸神余烬 · 墨羽引路 / v9.2.0
+# 诸神余烬 · 神兵战势 / v10.0.0
+
+[下载 Windows 单机版](versions/Ashes-v10.0.0.exe) · [回到 9.2](versions/Ashes-v9.2.0.exe) · [战斗画面](combat-v10.png) · [逐版更新记录](CHANGELOG.md) · [开发手记](DEVLOG.md)
+
+Windows 原生离线地牢肉鸽，无需安装或打开浏览器。9.2 的战斗主要靠持续普攻和闪避；精英房的活动空间也偏小。10.0 让武器有第二种攻击决策：在合适的方位打快速重击，或者冒险站稳蓄力。房间也给绕柱、拉线、聚怪留下空间。
+
+**最快上手**：主菜单 `H → 6 → 2` 进入自由实验室。按 `4` 练长矛，`G` 打开群靶，`C` 轮换英灵与本命武器。点按并松开 `U` 是短重击，按住约 0.58 秒再松开是蓄力重击。正式远征进入精英房即可体验大房间；按 `V` 可换固定全景。
+
+![10.0 战斗渲染测试](combat-v10.png)
+
+**存档与回退**：`%LOCALAPPDATA%\AshesOfTheGods100` 为独立目录。首次启动优先复制 9.2 的永久进度及可用检查点，也可从 9.1/9.0 迁移。退出 10.0 后直接运行 9.2 的 EXE，旧档不会被覆盖，新进度也不会倒灌。
+
+备份包：`Ashes-v10-source.zip` 和 `Ashes-v10-history.bundle`。源码解压后可用 `pwsh -NoProfile -File .\build.ps1 -Test` 重建；`git clone Ashes-v10-history.bundle Ashes-local` 可恢复开发提交与本地标签。
+
+---
+
+## 9.2 墨羽引路（历史说明）
 
 [下载 Windows 单机版](versions/Ashes-v9.2.0.exe) · [回到 9.1](versions/Ashes-v9.1.0.exe) · [教程画面](tutorial-v92.png) · [逐版更新记录](CHANGELOG.md) · [开发手记](DEVLOG.md)
 
