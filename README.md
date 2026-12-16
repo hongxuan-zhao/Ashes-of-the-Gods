@@ -1,4 +1,36 @@
-# 诸神余烬 · 神兵战势 / v10.0.0
+# 诸神余烬 · 万界机关 / v11.0.0
+
+[下载 Windows 单机版](versions/Ashes-v11.0.0.exe) · [上一版 10.5.0](versions/Ashes-v10.5.0.exe) · [游戏画面](terrain-v110.png) · [逐版更新记录](CHANGELOG.md) · [开发手记](DEVLOG.md)
+
+Windows 原生离线地牢肉鸽。无需安装或打开浏览器。以前的柱阵主要决定绕哪边走。这一版开始让场景本身参与战斗：同一个火坛可以被重击炸开、被毒强化，也可以主动用霜拆掉。
+
+**快速体验**：`H → 6 → 2` 进自由实验室，`Z` 轮换冰床、火坛、棱镜和关闭；`Y` 切元素，`J/U/K` 都可在适当距离试机关。正式远征在未清的大型普通和精英战斗房出现，不放在新手序章、紧凑房、商店或首领房。
+
+![万界机关测试预览](terrain-v110.png)
+
+**存档与回退**：`%LOCALAPPDATA%\AshesOfTheGods110` 为独立目录。优先迁移 10.5 的永久进度及可用检查点；还支持 10.0 / 9.2 / 9.1 / 9.0。退出后可直接运行上一版。
+
+备份包：`Ashes-v110-source.zip` 和 `Ashes-v110-history.bundle`。源码可用 `pwsh -NoProfile -File .\build.ps1 -Test` 重建；在空目录用 `git clone Ashes-v110-history.bundle Ashes-local` 可恢复开发提交和本地标签。
+
+---
+
+## 10.5.0 破阵断势（历史说明）
+
+[下载 Windows 单机版](versions/Ashes-v10.5.0.exe) · [上一版 10.0.0](versions/Ashes-v10.0.0.exe) · [游戏画面](posture-v105.png) · [逐版更新记录](CHANGELOG.md) · [开发手记](DEVLOG.md)
+
+Windows 原生离线地牢肉鸽。无需安装或打开浏览器。10.0 的重击主打招式差异，这一版加入可打破的敌人架势：破防重置攻势，创造短暂的安全输出窗口；也可以贴近残血目标接终结。
+
+**快速体验**：`H → 6 → 2` 进自由实验室。用风暴长剑走近练习靶，按住 `U` 约 0.58 秒再松开，等重击冷却结束后短按 `U`，靠近按 `X`。实验室略过残血条件，正式冒险不略过。
+
+![破阵断势测试预览](posture-v105.png)
+
+**存档与回退**：`%LOCALAPPDATA%\AshesOfTheGods105` 为独立目录。优先迁移 10.0 的永久进度和可用检查点，仍兼容 9.2/9.1/9.0。退出后双击上一版即可读取原档，新旧进度不双向同步。
+
+备份包：`Ashes-v105-source.zip` 和 `Ashes-v105-history.bundle`。源码可用 `pwsh -NoProfile -File .\build.ps1 -Test` 重建；在空目录用 `git clone Ashes-v105-history.bundle Ashes-local` 可恢复开发提交和本地标签。
+
+---
+
+## 10.0.0 神兵战势（历史说明）
 
 [下载 Windows 单机版](versions/Ashes-v10.0.0.exe) · [回到 9.2](versions/Ashes-v9.2.0.exe) · [战斗画面](combat-v10.png) · [逐版更新记录](CHANGELOG.md) · [开发手记](DEVLOG.md)
 
