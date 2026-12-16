@@ -1,4 +1,84 @@
-# 诸神余烬 · 万界机关 / v11.0.0
+# 诸神余烬 · 六神终战 / v14.0.0
+
+[下载 Windows 单机版](versions/Ashes-v14.0.0.exe) · [上一版 13.0.0](versions/Ashes-v13.0.0.exe) · [游戏画面](saga-v140.png) · [逐版更新记录](CHANGELOG.md) · [开发手记](DEVLOG.md)
+
+Windows 原生离线地牢肉鸽。无需安装或打开浏览器。战斗路线的最后一版重做了正篇六位首领的招式表。仍是每三层一场，五位章节首领加第 18 层终局提丰；保留可选隐藏首领。
+
+**体验位置**：正式远征第 3、6、9、12、15、18 层。各战以约 2/3 与 1/3 血量进入下一幕，第三幕在对应机制上加压，不靠单纯增加血量。
+
+![六神终战测试预览](saga-v140.png)
+
+**存档与回退**：`%LOCALAPPDATA%\AshesOfTheGods140` 独立存档；优先复制 13.0 的永久记录和可用检查点。保留 10.0 至 13.0 各独立 EXE、旧档与更新日志，退出后可直接运行所选旧版。
+
+备份包：`Ashes-v140-source.zip` 和 `Ashes-v140-history.bundle`。源码可用 `pwsh -NoProfile -File .\build.ps1 -Test` 重建；在空目录用 `git clone Ashes-v140-history.bundle Ashes-local` 可恢复开发提交和本地标签。
+
+---
+
+## 13.0.0 灵宠协战（历史说明）
+
+[下载 Windows 单机版](versions/Ashes-v13.0.0.exe) · [上一版 12.5.0](versions/Ashes-v12.5.0.exe) · [游戏画面](familiar-v130.png) · [逐版更新记录](CHANGELOG.md) · [开发手记](DEVLOG.md)
+
+Windows 原生离线地牢肉鸽。无需安装或打开浏览器。灵宠保留自动攻击，现在也能按战术需要主动指挥。主动招式、人宠协同和性格都在契约卡上提前说明。
+
+**操作**：远征在灵宠殿缔约后，战斗中按 `H` 使用主宠指令；副灵仍按原方式自动攻击。自由实验室 `F3` 可试用或轮换 12 种宠物，再按 `H`。
+
+![灵宠协战测试预览](familiar-v130.png)
+
+**存档与回退**：`%LOCALAPPDATA%\AshesOfTheGods130` 独立，优先复制 12.5 永久进度和可用检查点。迁移时已同行的宠物按种类分配初始性格，不覆盖旧档。
+
+备份包：`Ashes-v130-source.zip` 和 `Ashes-v130-history.bundle`。源码可用 `pwsh -NoProfile -File .\build.ps1 -Test` 重建；在空目录用 `git clone Ashes-v130-history.bundle Ashes-local` 可恢复开发提交和本地标签。
+
+---
+
+## 12.5.0 命运回响（历史说明）
+
+[下载 Windows 单机版](versions/Ashes-v12.5.0.exe) · [上一版 12.0.0](versions/Ashes-v12.0.0.exe) · [游戏画面](memory-v125.png) · [逐版更新记录](CHANGELOG.md) · [开发手记](DEVLOG.md)
+
+Windows 原生离线地牢肉鸽。无需安装或打开浏览器。战败不只是结算菜单。下一局走到相近进度，可以在战斗中看见上一局的灵影，重演它最后的闪转和出招。
+
+**体验方法**：在正式远征战败，再启程。抵达上次战败层或更深的精英/首领房，找青色菱形的前世余烬，靠近按 `E`。每局至多领取一次。
+
+![命运回响测试预览](memory-v125.png)
+
+**存档与回退**：`%LOCALAPPDATA%\AshesOfTheGods125` 独立，先读 12.0；没有前世记录的旧档会在首次正式战败时创建。12.0 原档保留。
+
+备份包：`Ashes-v125-source.zip` 和 `Ashes-v125-history.bundle`。源码可用 `pwsh -NoProfile -File .\build.ps1 -Test` 重建；在空目录用 `git clone Ashes-v125-history.bundle Ashes-local` 可恢复开发提交和本地标签。
+
+---
+
+## 12.0.0 神格觉醒（历史说明）
+
+[下载 Windows 单机版](versions/Ashes-v12.0.0.exe) · [上一版 11.5.0](versions/Ashes-v11.5.0.exe) · [游戏画面](awake-v120.png) · [逐版更新记录](CHANGELOG.md) · [开发手记](DEVLOG.md)
+
+Windows 原生离线地牢肉鸽。无需安装或打开浏览器。以前普攻按得久就能过不少房间。这一版用战斗风格给换招以可见回报，并让每个英灵的觉醒偏向不同打法。
+
+**玩法**：命中、变招和精准应对会给左侧风格条计分。觉醒蓄到 100% 后，在尚未清场的战斗中按 `T`；在自由实验室也可练习。
+
+![神格觉醒测试预览](awake-v120.png)
+
+**存档与回退**：`%LOCALAPPDATA%\AshesOfTheGods120` 独立，优先复制 11.5 的永久进度和可用检查点。旧档载入时充能默认为 0，旧 EXE 仍可直接运行。
+
+备份包：`Ashes-v120-source.zip` 和 `Ashes-v120-history.bundle`。源码可用 `pwsh -NoProfile -File .\build.ps1 -Test` 重建；在空目录用 `git clone Ashes-v120-history.bundle Ashes-local` 可恢复开发提交和本地标签。
+
+---
+
+## 11.5.0 围猎战局（历史说明）
+
+[下载 Windows 单机版](versions/Ashes-v11.5.0.exe) · [上一版 11.0.0](versions/Ashes-v11.0.0.exe) · [游戏画面](tactics-v115.png) · [逐版更新记录](CHANGELOG.md) · [开发手记](DEVLOG.md)
+
+Windows 原生离线地牢肉鸽。无需安装或打开浏览器。精英不再只是带一群各打各的小怪：部分队友会与它连线配合，指定战场还会出现打向双方的第三方炮火或可争夺的援护神印。
+
+**体验位置**：第 2 层起的精英战斗房有敌方配合；第 4 层起，部分精英房进入约 12 秒后触发一次战场事件。不需额外解锁或按键。
+
+![围猎战局测试预览](tactics-v115.png)
+
+**存档与回退**：`%LOCALAPPDATA%\AshesOfTheGods115` 独立，优先复制 11.0 永久记录及可用检查点，向下支持 10.5 到 9.0 的同类检查点。旧档保留。
+
+备份包：`Ashes-v115-source.zip` 和 `Ashes-v115-history.bundle`。源码可用 `pwsh -NoProfile -File .\build.ps1 -Test` 重建；在空目录用 `git clone Ashes-v115-history.bundle Ashes-local` 可恢复开发提交和本地标签。
+
+---
+
+## 11.0.0 万界机关（历史说明）
 
 [下载 Windows 单机版](versions/Ashes-v11.0.0.exe) · [上一版 10.5.0](versions/Ashes-v10.5.0.exe) · [游戏画面](terrain-v110.png) · [逐版更新记录](CHANGELOG.md) · [开发手记](DEVLOG.md)
 
