@@ -1,4 +1,20 @@
-# 诸神余烬 · 余烬之门 / v9.1.0
+# 诸神余烬 · 墨羽引路 / v9.2.0
+
+[下载 Windows 单机版](versions/Ashes-v9.2.0.exe) · [回到 9.1](versions/Ashes-v9.1.0.exe) · [教程画面](tutorial-v92.png) · [逐版更新记录](CHANGELOG.md) · [开发手记](DEVLOG.md)
+
+Windows 原生离线地牢肉鸽。无需安装，直接运行 EXE。9.2 重写新手序章：提示可慢慢读，关键操作要做成功，完成后自己决定何时继续。
+
+**试玩入口**：主菜单或世界树避难所按 `T`。`1` 是完整序章（7 节），`2` 是快速练习（拔剑、闪避、神力，共 3 节）。无存档的玩家首次启动可直接选择；也可以跳过，之后随时重温。
+
+![墨羽引路实机渲染预览](tutorial-v92.png)
+
+**存档与回退**：`%LOCALAPPDATA%\AshesOfTheGods92` 独立存档；优先复制 9.1 的永久进度和可用冒险检查点，也可直接从 9.0 迁移。如果只找到更旧的版本，只复制永久记录。退出 9.2 后可直接运行 9.1 的 EXE，原存档未覆盖，两个版本的进度不双向同步。
+
+另备份 `Ashes-v92-source.zip` 和 `Ashes-v92-history.bundle`。在解压目录运行 `pwsh -NoProfile -File .\build.ps1 -Test` 可重建并执行测试；`git clone Ashes-v92-history.bundle Ashes-local` 可恢复开发历史和本地版本标签。
+
+---
+
+## 9.1 余烬之门（历史说明）
 
 [下载 Windows 单机版](versions/Ashes-v9.1.0.exe) · [回到 9.0](versions/Ashes-v9.0.0.exe) · [实机预览](passage-v91.png) · [逐版更新记录](CHANGELOG.md) · [开发手记](DEVLOG.md)
 
