@@ -1,4 +1,20 @@
-# 诸神余烬 · 初燃之火 / v9.0.0
+# 诸神余烬 · 余烬之门 / v9.1.0
+
+[下载 Windows 单机版](versions/Ashes-v9.1.0.exe) · [回到 9.0](versions/Ashes-v9.0.0.exe) · [实机预览](passage-v91.png) · [逐版更新记录](CHANGELOG.md) · [开发手记](DEVLOG.md)
+
+Windows 原生离线地牢肉鸽。无需安装，直接运行 EXE。9.1 专门修正过门、传送阵和序章镜头直接跳切的问题。高频房门不插全屏说明；真正换楼层、进入主要场景才显示转场页。
+
+**试玩**：主菜单 `H` 进入避难所；`T → 1` 重温完整序章。正式冒险走向房门观察过门动画，在传送阵按 `E` 查看楼层转场。按 `V` 可减少视觉动效。
+
+![余烬之门实机对照](passage-v91.png)
+
+**回退**：`%LOCALAPPDATA%\AshesOfTheGods91` 为独立目录。首次启动优先复制 9.0 的永久记录及有效冒险检查点，包括当前楼层、血量和武器强化；只找到更旧版本时仍只继承永久进度。退出 9.1 后双击旧版 EXE 即可用旧存档继续，两个版本的后续进度不互相同步。
+
+另备份 `Ashes-v91-source.zip` 和 `Ashes-v91-history.bundle`。源码解压可运行 `pwsh -NoProfile -File .\build.ps1 -Test`；用 `git clone Ashes-v91-history.bundle Ashes-local` 可在新目录恢复开发历史和 13 个本地标签。
+
+---
+
+## 9.0 初燃之火（历史说明）
 
 [下载 Windows 单机版](versions/Ashes-v9.0.0.exe) · [回到 8.0](versions/Ashes-v8.0.0.exe) · [实机预览](dawn-v9.png) · [逐版更新记录](CHANGELOG.md) · [开发手记](DEVLOG.md)
 
